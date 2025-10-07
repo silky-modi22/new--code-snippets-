@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_embedded_help_role">
+    <sys_embedded_help_role action="INSERT_OR_UPDATE">
+        <order>1000</order>
+        <role display_value="x_1654734_github_0.user" name="x_1654734_github_0.user">47222bfb8310321050bfc710feaad3ff</role>
+        <sys_class_name>sys_embedded_help_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-07 11:22:13</sys_created_on>
+        <sys_id>cb226bfb8310321050bfc710feaad300</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>47222bfb8310321050bfc710feaad3ff</sys_name>
+        <sys_package display_value="Github integration" source="x_1654734_github_0">fa222bfb8310321050bfc710feaad3e4</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Github integration">fa222bfb8310321050bfc710feaad3e4</sys_scope>
+        <sys_update_name>sys_embedded_help_role_cb226bfb8310321050bfc710feaad300</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-07 11:22:13</sys_updated_on>
+    </sys_embedded_help_role>
+</record_update>
